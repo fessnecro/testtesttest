@@ -1,0 +1,17 @@
+/vendor
+/node_modules
+/public/build
+/storage/*.key
+/storage/framework/cache/*
+/storage/framework/sessions/*
+/storage/framework/testing/*
+/storage/framework/views/*
+/storage/logs/*
+!.gitkeep
+.env
+.env.backup
+.phpunit.result.cache
+.phpunit.cache
+.idea
+.vscode
+docker-compose.override.yml
